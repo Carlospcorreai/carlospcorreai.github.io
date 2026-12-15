@@ -1,0 +1,5 @@
+main:
+  - title: "Estudiantes"
+    url: /estudiantes/
+  - title: "Material de cursos"
+    url: /docencia/
