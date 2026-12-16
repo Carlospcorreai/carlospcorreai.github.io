@@ -14,6 +14,7 @@ Estudiantes de Ingeniería Civil Industrial de la Universidad Andrés Bello a qu
 | Año | Estudiante | Título del proyecto |
 |:----|:-----------|:--------------------|
 | 2026 | Luciano Cruzat Pinto | Diseño de un sistema de gestión y control de inventarios para mejorar la trazabilidad de recursos en eventos deportivos |
+| 2026 | Jorge Henríquez Muñoz | Evaluación técnica y económica para implementar una aplicación móvil orientada a la formalización de ingresos y gestión de servicios de uso puntual en la Región Metropolitana: Infinity Codeworks SpA |
 | 2026 | Antonia Lagunas Jiménez | Identificación de clientes de alto potencial en banca y retail mediante modelos de clustering |
 | 2026 | Benjamín Rubina Negrón | Análisis y revisión de abuso de Geofence por parte de riders en la plataforma PedidosYa |
 | 2026 | Javier Soto Durand | Diseño de un sistema de gestión inteligente para la optimización de la cadena de suministro y producción en una fábrica de chocolates: caso Óbolo |
