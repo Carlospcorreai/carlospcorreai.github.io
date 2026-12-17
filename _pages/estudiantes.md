@@ -7,11 +7,9 @@ redirect_from:
   - /students/
 ---
 
-Estudiantes de Ingeniería Civil Industrial de la Universidad Andrés Bello a quienes he guiado o evaluado en su titulación.
+Estudiantes de Ingeniería Civil Industrial de la Universidad Andrés Bello a quienes he guiado en su titulación.
 
 ## Proyecto de Título
-
-Proyectos en los que participé como profesor guía.
 
 | Año | Estudiante | Título del proyecto |
 |:----|:-----------|:--------------------|
@@ -35,16 +33,3 @@ Proyectos en los que participé como profesor guía.
 | Año | Estudiante | Título del proyecto |
 |:----|:-----------|:--------------------|
 | 2026 | Paddy Ramírez Millares | Optimización de la gestión financiera en una pyme del sector de monitoreo ambiental: análisis y propuesta de mejora en EnviroNet |
-
-## Comisión evaluadora
-
-Exámenes de Proyecto de Título en los que integré la comisión como profesor invitado. Profesor guía: Felipe Torres Vyhmeister.
-
-| Año | Estudiante | Título del proyecto |
-|:----|:-----------|:--------------------|
-| 2026 | Sebastián Cartagena Navarrete | Gestión de inventarios automatizada e integrada para pequeñas y medianas empresas de retail |
-| 2026 | Diego Flores Rodríguez | Optimización del monitoreo operativo de técnicos mediante automatización de datos en el negocio de fibra hogar B2C de Entel |
-| 2026 | Alan Goenaga Hernández | Evaluación de técnicas de recuperación de aguas en piscinas de salmuera en el Salar de Atacama y sus alternativas |
-| 2026 | Ignacio Silva Bravo | Modelo de predicción de incumplimientos en RILes (DS 90) como herramienta de gestión ambiental: aplicación a metales pesados e hidrocarburos en la bahía de Quintero, Valparaíso |
-| 2026 | Vicente Silva Torres | Plan de transformación digital y control de gestión para Olate Propiedades |
-| 2026 | Ángel Vera Valenzuela | Diseño de un sistema de alerta temprana basado en inteligencia de negocios para la predicción de quiebres de stock orientado a pymes del sector logístico |
