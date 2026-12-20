@@ -38,11 +38,11 @@ author:
   googlescholar    : "https://scholar.google.com/citations?user=Hq4tjxcAAAAJ&hl=es"
   inspire-hep      : # URL
   impactstory      : # URL
-  orcid            : # PENDIENTE: "https://orcid.org/0000-0000-0000-0000"
+  orcid            : 
   semantic         : # URL
   ssrn             : # URL
   pubmed           : 
-  researchgate     : # PENDIENTE: "https://www.researchgate.net/profile/Nombre-Apellido"
+  researchgate     : # URL
   scopus           : # URL
   zotero           : # URL
 
