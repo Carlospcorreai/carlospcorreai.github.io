@@ -10,4 +10,4 @@ Antes trabajé 16 años en el Banco Central de Chile, en cuentas nacionales, mod
 
 Soy Magíster en Finanzas de la Universidad de Chile y actualmente curso el Magíster en Ciencias de la Computación en la misma universidad.
 
-En este sitio están los [proyectos de título que he guiado](/estudiantes/) y el [material de mis cursos](/docencia/).
+En este sitio están los [proyectos de título que he guiado](/estudiantes/), el [material de mis cursos](/docencia/) y mi [CV](/cv/).

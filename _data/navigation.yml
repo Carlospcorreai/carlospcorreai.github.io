@@ -3,3 +3,5 @@ main:
     url: /estudiantes/
   - title: "Material de cursos"
     url: /docencia/
+  - title: "CV"
+    url: /cv/
